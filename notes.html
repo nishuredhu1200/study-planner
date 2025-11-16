@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Planner - Notes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Study Planner</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="notes.html">Notes</a>
+      <a href="links.html">Links</a>
+      <a href="todo.html">To-Do</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Study Notes</h2>
+
+    <div class="notes-actions">
+      <input id="newNoteTitle" placeholder="Note title" />
+      <textarea id="newNoteContent" placeholder="Write note..." rows="3"></textarea>
+      <button id="addNoteBtn">Add Note</button>
+      <button id="loadNotesBtn">Load Notes</button>
+      <button id="clearNotesBtn">Clear All</button>
+    </div>
+
+    <div id="notesGrid" class="notes-grid">
+      <!-- Notes will appear here -->
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

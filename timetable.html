@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Planner - Timetable</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Study Planner</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="notes.html">Notes</a>
+      <a href="links.html">Links</a>
+      <a href="todo.html">To-Do</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Weekly Timetable</h2>
+
+    <div class="btn-box">
+      <button id="saveTableBtn">Save Timetable</button>
+      <button id="loadTableBtn">Load Timetable</button>
+      <button id="resetTableBtn">Reset</button>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <tr>
+          <th>Day</th>
+          <th>Morning</th>
+          <th>Afternoon</th>
+          <th>Evening</th>
+          <th> Night</th>
+        </tr>
+
+        <tr>
+          <td>Monday</td>
+          <td><input class="slot" id="mon_m" placeholder="e.g. Python"></td>
+          <td><input class="slot" id="mon_a" placeholder="e.g. Maths"></td>
+          <td><input class="slot" id="mon_e" placeholder="e.g. Revision"></td> 
+          <td> <input class="slot" id="mon_n" placeholder="e.g Night study session"</td>
+        </tr>
+
+        <tr>
+          <td>Tuesday</td>
+          <td><input class="slot" id="tue_m"></td>
+          <td><input class="slot" id="tue_a"></td>
+          <td><input class="slot" id="tue_e"></td>
+          <td>
+            <input class="slot" id="tue_n">
+          </td>
+          
+        </tr>
+
+        <tr>
+          <td>Wednesday</td>
+          <td><input class="slot" id="wed_m"></td>
+          <td><input class="slot" id="wed_a"></td>
+          <td><input class="slot" id="wed_e"></td>
+          <td> <input class="slot"id="wed_n"></td>
+        </tr>
+
+        <tr>
+          <td>Thursday</td>
+          <td><input class="slot" id="thu_m"></td>
+          <td><input class="slot" id="thu_a"></td>
+          <td><input class="slot" id="thu_e"></td>
+          <td> <input class="slot" id="thu_n"></td>
+        </tr>
+
+        <tr>
+          <td>Friday</td>
+          <td><input class="slot" id="fri_m"></td>
+          <td><input class="slot" id="fri_a"></td>
+          <td><input class="slot" id="fri_e"></td>
+          <td> <input class="slot" id="fri_n"></td>
+        </tr>
+
+        <tr>
+          <td>Saturday</td>
+          <td><input class="slot" id="sat_m"></td>
+          <td><input class="slot" id="sat_a"></td>
+          <td><input class="slot" id="sat_e"></td>
+          <td> <input class="slot" id="sat_n"></td>
+        </tr>
+
+        <tr>
+          <td>Sunday</td>
+          <td colspan="3" style="text-align:center; font-weight:bold;">
+            ENERGY RESTORING DAY!! MAIN FOCUS: ROOM SET-UP, HARI CARE, SKIN
+          </td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Planner - To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Study Planner</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="notes.html">Notes</a>
+      <a href="links.html">Links</a>
+      <a href="todo.html">To-Do</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>To-Do List</h2>
+
+    <div class="todo-input">
+      <input type="text" id="todoText" placeholder="Add a task..." />
+      <button id="addTodoBtn">Add</button>
+      <button id="loadTodoBtn">Load</button>
+      <button id="clearTodoBtn">Clear</button>
+    </div>
+
+    <ul id="todoList" class="todo-list"></ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Planner - Links</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Study Planner</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="notes.html">Notes</a>
+      <a href="links.html">Links</a>
+      <a href="todo.html">To-Do</a>
+    </nav>
+  </header>
+
+  <section class="section">
+    <h2>Important Links</h2>
+    <div class="links-actions">
+      <input id="linkText" placeholder="Link title (e.g. Python Course)" />
+      <input id="linkURL" placeholder="https://example.com" />
+      <button id="addLinkBtn">Add Link</button>
+      <button id="loadLinksBtn">Load Links</button>
+      <button id="clearLinksBtn">Clear All</button>
+    </div>
+
+    <ul id="linksList" class="link-list">
+      <!-- Links appear here -->
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

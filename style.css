@@ -1,0 +1,60 @@
+/* --- Basic Reset --- */
+* { box-sizing: border-box; margin:0; padding:0; font-family: "Poppins", sans-serif; }
+body { background:#f4f6ff; color:#222; line-height:1.5; }
+
+/* Header / Nav */
+header {
+  background:#a8d8ff; padding:12px 20px; display:flex; align-items:center; justify-content:space-between;
+}
+header h1 { font-size:20px; font-weight:600; }
+nav a { margin-left:14px; text-decoration:none; color:#222; font-weight:500; }
+nav a:hover { color:#003f8a; }
+
+/* Hero / Main */
+.hero { padding:50px 20px; text-align:center; background:#d6c7ff; }
+.hero h2 { font-size:28px; margin-bottom:8px; }
+.home-cards { display:flex; gap:12px; justify-content:center; margin-top:18px; flex-wrap:wrap; }
+.card { background:white; padding:16px 20px; border-radius:10px; text-decoration:none; color:#222; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+
+/* Sections */
+.section { padding:40px 20px; max-width:1000px; margin:0 auto; }
+.section h2 { font-size:24px; margin-bottom:18px; }
+
+/* Buttons */
+.btn-box, .notes-actions, .links-actions, .todo-input { margin-bottom:14px; display:flex; gap:10px; flex-wrap:wrap; }
+button { padding:8px 12px; border:none; border-radius:8px; background:#a8d8ff; cursor:pointer; }
+button:hover { opacity:0.9; }
+
+/* Table */
+.table-container { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; background:white; border-radius:8px; overflow:hidden; box-shadow:0 6px 18px rgba(0,0,0,0.04); }
+th { background:#a8d8ff; padding:12px; text-align:center; }
+td { padding:10px; text-align:center; border-bottom:1px solid #eee; }
+.slot { width:95%; padding:8px; border-radius:6px; border:1px solid #ccc; }
+
+/* Notes grid */
+.notes-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin-top:12px; }
+.note-card { background:#ffe6c7; padding:12px; border-radius:10px; min-height:90px; position:relative; }
+
+/* Links list */
+.link-list { list-style:none; margin-top:12px; }
+.link-list li { padding:10px; background:#fff; margin-bottom:8px; border-radius:8px; }
+.link-list a { text-decoration:none; color:#0056b3; }
+
+/* Todo list */
+.todo-list { margin-top:12px; list-style:none; }
+.todo-list li { padding:10px; background:#eaffea; margin-bottom:8px; border-radius:8px; cursor:pointer; }
+.todo-list li.completed { text-decoration:line-through; opacity:0.7; }
+
+/* Inputs */
+input[type="text"], textarea { padding:8px; border-radius:8px; border:1px solid #bbb; }
+
+/* Footer */
+footer { background:#a8d8ff; padding:12px 20px; text-align:center; margin-top:20px; }
+
+/* Responsive */
+@media (max-width:640px) {
+  .home-cards { flex-direction:column; align-items:center; }
+  nav { display:flex; gap:8px; overflow-x:auto; }
+  table th, table td { font-size:14px; padding:8px; }
+}
